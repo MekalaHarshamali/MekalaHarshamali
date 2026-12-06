@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**MekalaHarshamali/MekalaHarshamali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Mekala Harshamali 👋
 
-Here are some ideas to get you started:
+🎓 **Undergraduate in Computer Network & Cyber Security**  
+💻 **Passionate about Web Development, Networking & Cybersecurity**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 About Me
+- 🔭 I’m currently studying **Computer Network & Cyber Security (CNCS)**
+- 🌱 Exploring **Web Technologies, Network Security, and Software Development**
+- 🤝 Open to collaborating on exciting **Web & Security projects**
+
+---
+
+### 🛠️ Languages & Tools
+<p align="left">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
+
+---
+
+### 🌐 Connect with Me
+<p align="left">
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" />
+  </a>
+</p>
+ 
+
+
