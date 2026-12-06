@@ -1,4 +1,3 @@
-
 # Hi there, I'm Mekala Harshamali 👋
 
 🎓 **Undergraduate in Computer Network & Cyber Security**  
@@ -32,6 +31,3 @@
     <img src="https://shields.io" />
   </a>
 </p>
- 
-
-
